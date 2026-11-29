@@ -21,4 +21,12 @@ export const PHRASES_IT: Phrase[] = [
   { re: 'come si dice', phrase: 'Come si dice …?', en: 'How do you say …?', literal: 'how does one say …?', note: 'si + verb = one / people: come si dice “book” in italiano?' },
   { re: 'di dove sei|di dove è|sono di', phrase: 'Di dove sei? Sono di …', en: 'Where are you from? I’m from …', literal: 'of where are you? I am of …', note: 'Origin uses essere di + city: sono di Roma.' },
   { re: '(vado|vai|va|andiamo|andate|vanno) da', phrase: 'andare da …', en: 'to go to someone’s (place)', literal: 'to go from / at …', note: 'da + a person = at their place: vado da Marco = I’m going to Marco’s.' },
+  { re: 'da quanto tempo|(\\p{L}+) da (\\p{N}+|due|tre|quattro|cinque|sei|dieci) (anni|mesi|settimane|giorni)', phrase: 'da + time', en: 'for (and still now)', literal: 'from … time', note: 'Present + da for something still going on: studio italiano da due anni = I’ve been studying Italian for two years.' },
+  { re: '(\\p{N}+|due|tre|un|una|cinque|dieci) (anni|mesi|settimane|giorni|ore|minuti) fa', phrase: '… fa', en: '… ago', literal: '… makes', note: 'fa goes after the time: due anni fa = two years ago.' },
+  { re: '(sto|stai|sta|stiamo|state|stanno) per', phrase: 'stare per + infinitive', en: 'to be about to', literal: 'to stay for', note: 'Il treno sta per partire = the train is about to leave.' },
+  { re: '(mi|ti|gli|le|ci|vi) manca|(mi|ti|gli|le|ci|vi) mancano', phrase: 'mi manca', en: 'I miss', literal: '… is missing to me', note: 'Like piacere: the thing you miss is the subject. Mi manca la città, mi mancano i miei amici.' },
+  { re: '(ho|hai|ha|abbiamo|avete|hanno) paura', phrase: 'avere paura (di)', en: 'to be afraid (of)', literal: 'to have fear', note: 'Fear is something you have: ho paura dei cani.' },
+  { re: 'che peccato', phrase: 'Che peccato!', en: 'What a shame!', literal: 'what a sin', note: 'A common reaction to bad news.' },
+  { re: 'basta così', phrase: 'Basta così.', en: 'That’s all. / That’s enough.', literal: 'it is enough like this', note: 'What you say in a shop when you don’t want anything else.' },
+  { re: 'fare il bucato|(ho|abbiamo|hai|ha) fatto il bucato', phrase: 'fare il bucato', en: 'to do the laundry', literal: 'to make the laundry', note: 'Housework often uses fare: fare il bucato, fare le pulizie, fare la spesa.' },
 ];

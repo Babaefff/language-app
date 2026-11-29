@@ -218,6 +218,24 @@ const IT: WritingPrompt[] = [
     words: [25, 50], units: ['it-a1-06', 'it-a1-15'],
     model: "Il sabato mattina vado al mercato. Compro il pane, la frutta e un chilo di mele. Le mele costano due euro. Poi vado al supermercato e prendo il latte e il formaggio. Al mercato è tutto buono e non è caro.",
   },
+  {
+    id: 'it-w-weekend', level: 'A2', title: 'My last weekend', prompt: 'Write an email to a friend about what you did last weekend (use the passato prossimo).',
+    points: [{ text: 'Where you went', keys: ['sono andato', 'sono andata', 'siamo andati', 'siamo andate', 'sono partito', 'sono partita'] }, { text: 'What you did', keys: ['ho visto', 'abbiamo visto', 'ho mangiato', 'abbiamo mangiato', 'ho fatto', 'abbiamo fatto', 'ho visitato', 'abbiamo visitato'] }, { text: 'Who you were with', keys: ['con'] }, { text: 'What it was like', keys: ['era', 'faceva', 'bellissimo', 'bellissima', 'divertente'] }],
+    words: [50, 80], units: ['it-a2-01', 'it-a2-02', 'it-a2-03'],
+    model: "Ciao Giulia! Il fine settimana scorso sono andata a Verona con mio fratello. Sabato abbiamo visitato l'Arena e abbiamo mangiato in una trattoria tipica. Faceva caldo, così il pomeriggio siamo andati al lago di Garda. La sera abbiamo visto un concerto all'aperto: era bellissimo! Domenica siamo tornati in treno. E tu, che cosa hai fatto? Un bacio, Emma",
+  },
+  {
+    id: 'it-w-child', level: 'A2', title: 'When I was a child', prompt: 'Describe your childhood (use the imperfetto).',
+    points: [{ text: 'Where you lived', keys: ['abitavo', 'vivevo'] }, { text: 'What you were like', keys: ['ero', 'timido', 'timida', 'vivace'] }, { text: 'What you used to do', keys: ['giocavo', 'andavo', 'facevo', 'guardavo'] }, { text: 'People around you', keys: ['mia madre', 'mio padre', 'i miei', 'nonni', 'amici'] }],
+    words: [50, 80], units: ['it-a2-04'],
+    model: "Da bambina abitavo in un piccolo paese vicino al mare. Ero una bambina vivace e un po' testarda. D'estate andavo in spiaggia tutti i giorni con mio fratello e giocavamo a pallavolo. Mia nonna abitava con noi e faceva una torta buonissima ogni domenica. La sera guardavamo la televisione tutti insieme. Mi ricordo che ero molto felice.",
+  },
+  {
+    id: 'it-w-compare', level: 'A2', title: 'City or countryside?', prompt: 'Compare living in the city and in the countryside. Which do you prefer and why?',
+    points: [{ text: 'Compare the two', keys: ['più', 'meno', 'come'] }, { text: 'Good and bad points', keys: ['però', 'ma', 'anche'] }, { text: 'Your choice', keys: ['preferisco', 'secondo me', 'mi piace'] }],
+    words: [50, 80], units: ['it-a2-07', 'it-a2-18'],
+    model: "Secondo me la città è più interessante della campagna: ci sono più negozi, cinema e ristoranti. Però è anche più cara e più rumorosa. In campagna la vita è più tranquilla e le case sono meno care, ma i negozi sono lontani. Io abito in città da cinque anni, però preferisco la campagna, perché amo la natura e il silenzio.",
+  },
 ];
 
 export const WRITING: WritingPrompt[] = LANG === 'de' ? DE : LANG === 'fr' ? FR : LANG === 'ru' ? RU : LANG === 'it' ? IT : ES;

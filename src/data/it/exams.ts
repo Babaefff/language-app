@@ -91,8 +91,93 @@ const A1: Exam = {
   ],
 };
 
+const A2: Exam = {
+  id: 'it-exam-a2', level: 'A2', title: 'Mock exam A2',
+  basedOn: 'Format of the CILS A2 (Università per Stranieri di Siena)',
+  modules: [
+    {
+      id: 'hoeren', title: 'Test di ascolto', titleEn: 'Listening', minutes: 25,
+      parts: [
+        {
+          title: 'Prova 1', plays: 2,
+          instructions: 'Ascolta i dialoghi e scegli la risposta giusta.',
+          instructionsEn: 'Listen to the dialogues and choose the right answer. Each plays twice.',
+          items: [
+            { audio: '– Allora, com\'è andata la vacanza? – Benissimo! Siamo andati in Sardegna. Ha fatto bel tempo tutti i giorni, tranne l\'ultimo.', q: 'Il tempo in vacanza:', options: ['Bello, tranne l\'ultimo giorno', 'Brutto tutti i giorni', 'Ha piovuto all\'inizio'], answer: 0 },
+            { audio: '– Hai visto il film ieri sera? – No, ero troppo stanco, sono andato a letto alle nove.', q: 'Perché non ha visto il film?', options: ['Era stanco.', 'Lavorava.', 'Era malato.'], answer: 0 },
+            { audio: '– Vorrei provare questa giacca nella 42. – Mi dispiace, è rimasta solo la 40 e la 44.', q: 'Quale taglia non c\'è più?', options: ['La 42', 'La 40', 'La 44'], answer: 0 },
+            { audio: '– Da quanto tempo abiti qui? – Da tre anni. Prima abitavo a Genova.', q: 'Da quanto tempo abita qui?', options: ['Da tre anni', 'Da tre mesi', 'Abita a Genova'], answer: 0 },
+          ],
+        },
+        {
+          title: 'Prova 2', plays: 2,
+          instructions: 'Ascolta e rispondi.',
+          instructionsEn: 'Listen and answer. Each plays twice.',
+          items: [
+            { audio: 'Ciao Elena, sono Marco. Stasera non posso venire al cinema, ho un problema con la macchina. Possiamo andarci domani? Richiamami!', q: 'Perché Marco non va al cinema?', options: ['Ha un problema con la macchina.', 'È malato.', 'Deve lavorare.'], answer: 0 },
+            { audio: 'Attenzione: il treno regionale per Firenze delle 14.20 partirà con quindici minuti di ritardo dal binario sette.', q: 'Il treno parte…', options: ['alle 14.35.', 'alle 14.20.', 'dal binario 15.'], answer: 0 },
+            { audio: 'Buongiorno, la chiamo dalla biblioteca. Il libro che aveva chiesto è arrivato. Può venire a prenderlo fino a venerdì.', q: 'Che cosa deve fare la persona?', options: ['Prendere il libro entro venerdì', 'Restituire un libro', 'Pagare una multa'], answer: 0 },
+            { audio: 'Mamma, sono arrivata all\'aeroporto, ma il mio volo è stato cancellato. Prendo quello di domani mattina e dormo in albergo.', q: 'Che cosa è successo?', options: ['Il volo è stato cancellato.', 'Ha perso il treno.', 'Ha dimenticato il passaporto.'], answer: 0 },
+          ],
+        },
+      ],
+    },
+    {
+      id: 'lesen', title: 'Test di comprensione della lettura', titleEn: 'Reading', minutes: 35,
+      parts: [
+        {
+          title: 'Prova 1',
+          instructions: 'Leggi il testo e rispondi alle domande.',
+          instructionsEn: 'Read the text and answer the questions.',
+          text: 'Mi chiamo Giorgio e ho trentacinque anni. Fino all\'anno scorso lavoravo in banca a Milano: guadagnavo bene, ma ero sempre stressato e non vedevo mai la mia famiglia. Un giorno ho deciso di cambiare vita. Ho lasciato il lavoro e con mia moglie abbiamo aperto un piccolo albergo in montagna. Adesso lavoriamo tanto, soprattutto d\'estate, però siamo più tranquilli e i nostri figli crescono nella natura.',
+          items: [
+            { q: 'Prima Giorgio lavorava…', options: ['in banca.', 'in un albergo.', 'in montagna.'], answer: 0 },
+            { q: 'Qual era il problema?', options: ['Era stressato e non vedeva la famiglia.', 'Guadagnava poco.', 'Non gli piaceva Milano.'], answer: 0 },
+            { q: 'Adesso Giorgio…', options: ['ha un albergo con la moglie.', 'lavora a Milano.', 'non lavora più.'], answer: 0 },
+            { q: 'Quando lavorano di più?', options: ['D\'estate', 'D\'inverno', 'Il fine settimana'], answer: 0 },
+          ],
+        },
+        {
+          title: 'Prova 2',
+          instructions: 'Leggi gli annunci e scegli la risposta giusta.',
+          instructionsEn: 'Read the adverts and choose the right answer.',
+          items: [
+            { text: 'AFFITTASI bilocale arredato vicino all\'università. 600 € al mese, spese comprese. Solo studenti. Tel. 340 112 2345 (ore pasti).', q: 'L\'appartamento è…', options: ['per studenti.', 'per famiglie.', 'senza mobili.'], answer: 0 },
+            { text: 'CERCASI cameriere/a per il fine settimana. Esperienza minima un anno. Presentarsi con il curriculum dal lunedì al venerdì, ore 15–18.', q: 'Per questo lavoro serve…', options: ['un anno di esperienza.', 'una laurea.', 'una macchina.'], answer: 0 },
+            { text: 'PALESTRA "FORMA"\nOfferta di settembre: iscrizione gratis e primo mese a metà prezzo!', q: 'A settembre…', options: ['l\'iscrizione non si paga.', 'la palestra è chiusa.', 'tutti i mesi costano la metà.'], answer: 0 },
+            { text: 'MUSEO CIVICO\nChiuso il lunedì. Prima domenica del mese: ingresso gratuito.', q: 'Quando si entra gratis?', options: ['La prima domenica del mese', 'Il lunedì', 'Tutte le domeniche'], answer: 0 },
+          ],
+        },
+        {
+          title: 'Prova 3',
+          instructions: 'Leggi l\'email. Vero o falso?',
+          instructionsEn: 'Read the email. True or false?',
+          text: 'Cara Silvia,\nscusa se non ti ho scritto prima, ma ho avuto una settimana pazzesca! Lunedì ho cominciato il nuovo lavoro: i colleghi sono simpatici, ma il capo è un po\' severo. Giovedì sono andata a vedere un appartamento vicino all\'ufficio: è più piccolo di quello di adesso, ma è luminoso e costa meno. Credo di prenderlo! Ci vediamo sabato?\nUn bacio,\nFrancesca',
+          items: [
+            { q: 'Francesca ha cominciato un nuovo lavoro.', options: VF, answer: 0 },
+            { q: 'Il capo è molto simpatico.', options: VF, answer: 1 },
+            { q: 'Il nuovo appartamento è più grande.', options: VF, answer: 1 },
+            { q: 'Il nuovo appartamento costa meno.', options: VF, answer: 0 },
+          ],
+        },
+      ],
+    },
+  ],
+  writing: [
+    {
+      title: 'Produzione scritta',
+      prompt: 'Scrivi un\'email a un amico italiano per raccontare le tue ultime vacanze: dove sei andato, con chi, che cosa hai fatto, com\'era il tempo.',
+      promptEn: 'Write an email to an Italian friend about your last holiday: where you went, who with, what you did, what the weather was like.',
+      points: ['Dove sei andato/a?', 'Con chi?', 'Che cosa hai fatto?', 'Com\'era il tempo?'],
+      words: [50, 80],
+      model: 'Ciao Marco! A luglio sono andata in Puglia con mia sorella. Siamo partite in macchina e ci siamo fermate una settimana in un piccolo albergo vicino al mare. Ogni mattina andavamo in spiaggia e la sera mangiavamo il pesce in centro. Un giorno abbiamo visitato Alberobello: era bellissimo! Faceva molto caldo, ma il mare era fantastico. E tu, dove sei stato? Un abbraccio, Kate',
+      checklist: ['Greeting and sign-off', 'All four points', 'Passato prossimo for events (siamo partite, abbiamo visitato)', 'Imperfetto for background and habits (faceva caldo, andavamo)', 'essere + agreement (sono andata)', 'About 60–80 words'],
+    },
+  ],
+};
+
 /** Spread the right answers over all positions (the data lists them first). */
 const spread = (e: Exam): Exam => ({ ...e, modules: e.modules.map((m) => ({ ...m, parts: m.parts.map((p) => ({ ...p, items: vary(p.items) })) })) });
 
-/** A1 for now; A2 and B1 come with those levels. */
-export const EXAMS_IT: Exam[] = [A1].map(spread);
+/** A1 and A2; B1 comes with that level. */
+export const EXAMS_IT: Exam[] = [A1, A2].map(spread);

@@ -26,7 +26,7 @@ export const SMALL_IT: Record<string, string> = {
   // Forms and words used before their own lesson
   ho: 'I have', hai: 'you have', ha: 'has', è: 'is', sono: 'I am / they are', sei: 'you are / six', siamo: 'we are', siete: 'you are (plural)',
   sto: 'I am (stare: how I am)', stai: 'you are (stare: how you are)', sta: 'is (stare)', vado: 'I go', vai: 'you go', va: 'goes',
-  faccio: 'I do / I make', fai: 'you do', fa: 'does / makes (fa caldo = it’s hot)', piace: 'pleases (mi piace = I like)', piacciono: 'please (mi piacciono = I like, several things)',
+  faccio: 'I do / I make', fai: 'you do', fa: 'does / makes (fa caldo = it’s hot) / ago (due anni fa)', piace: 'pleases (mi piace = I like)', piacciono: 'please (mi piacciono = I like, several things)',
   chiamo: 'call (mi chiamo = my name is)', chiami: 'call (ti chiami = your name is)', chiama: 'calls / is called', può: 'can (you, formal) / he can', significa: 'means',
   dice: 'says (come si dice = how do you say)', vorrei: 'I would like', parte: 'leaves (partire)', arriva: 'arrives', costa: 'costs', costano: 'cost (plural)',
   mele: 'apples', ragazza: 'girl', ragazze: 'girls', ragazzo: 'boy', ragazzi: 'boys / young people', amica: 'friend (female)', amico: 'friend', amici: 'friends', persone: 'people',
@@ -38,5 +38,12 @@ export const SMALL_IT: Record<string, string> = {
   anni: 'years (ho … anni = I am … years old)', solito: 'usual (di solito = usually)', destra: 'right (a destra = on the right)', sinistra: 'left (a sinistra = on the left)',
   fine: 'end (il fine settimana = the weekend)', settimana: 'week', caldo: 'hot / heat (fa caldo = it’s hot)', freddo: 'cold (fa freddo = it’s cold)', favore: 'favour (per favore = please)',
   nere: 'black (feminine plural)', mal: 'bad (mal di testa = headache)', ore: 'hours / o’clock', mezza: 'half (e mezza = half past)', quarto: 'quarter',
-  ritardo: 'delay (in ritardo = late)', orario: 'timetable (in orario = on time)', lavorare: 'to work', presto: 'soon / early (a presto = see you soon)',
+  ritardo: 'delay (in ritardo = late)',
+  // A2
+  scorsa: 'last (la settimana scorsa)', scorso: 'last (il mese scorso)', tornati: 'came back (plural)', uscita: 'gone out (a woman)', restati: 'stayed (plural)', campagna: 'countryside',
+  ogni: 'every', buonissima: 'very good', buonissimo: 'very good', rex: 'Rex (a dog’s name)', temporale: 'storm', delfino: 'dolphin', economia: 'economics', "quest'": 'this (before a vowel)',
+  "quest'azienda": 'this company', fuori: 'outside / out', li: 'them (masculine)', comprati: 'bought (plural)', comprata: 'bought (feminine)', giorno: 'day', giorni: 'days', passeggiata: 'walk (fare una passeggiata = to go for a walk)',
+  azzurro: 'light blue / sky blue', chilometri: 'kilometres', stare: 'to stay / to be (stare per = to be about to)', forma: 'shape (in forma = fit)', peccato: 'shame (che peccato = what a shame)',
+  etti: 'hundreds of grams (due etti = 200 g)', mezzo: 'half', basta: 'enough (basta così = that’s all)', 'così': 'so / like this', numero: 'number', carta: 'card / paper', mese: 'month',
+  giappone: 'Japan', fronte: 'front (di fronte a = opposite)', cani: 'dogs', partire: 'to leave', sicilia: 'Sicily', volte: 'times (tre volte = three times)', orario: 'timetable (in orario = on time)', lavorare: 'to work', presto: 'soon / early (a presto = see you soon)',
 };

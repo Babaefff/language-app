@@ -55,8 +55,8 @@ describe('Italian course', () => {
     for (const [u, ls] of Object.entries(m.course.UNIT_LESSONS)) for (const l of ls) expect(m.grammar.GRAMMAR_MAP[l], `${u}: ${l}`).toBeDefined();
     for (const r of [...m.readings.READINGS, ...m.readings.SONGS]) expect(r.translation.length, r.id).toBe(r.paragraphs.length);
     expect(m.readings.SONGS.length).toBeGreaterThanOrEqual(5);
-    // A1 for now (A2 and B1 readings come with those levels).
-    expect(m.readings.READINGS.length).toBeGreaterThanOrEqual(6);
+    // A1 and A2 for now (B1 readings come with that level).
+    expect(m.readings.READINGS.length).toBeGreaterThanOrEqual(11);
     for (const r of m.readings.READINGS) for (const q of r.questions) expect(q.answer, `${r.id}: ${q.q}`).toBeLessThan(q.options.length);
     for (const r of m.readings.SONGS) if (r.timings) {
       expect(r.timings.length, `${r.id} timings`).toBe(r.paragraphs.join('\n').split('\n').length);
@@ -100,7 +100,7 @@ describe('Italian course', () => {
 
   it('mock exams are well-formed, with answers in varied positions', async () => {
     const { EXAMS } = await import('./exams');
-    expect(EXAMS.map((e) => e.level)).toEqual(['A1']);
+    expect(EXAMS.map((e) => e.level)).toEqual(['A1', 'A2']);
     const positions = new Set<number>();
     for (const e of EXAMS) {
       for (const mod of e.modules) for (const p of mod.parts) {
