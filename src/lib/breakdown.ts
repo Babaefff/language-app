@@ -9,10 +9,10 @@ import { LANG } from '../data/lang';
 export interface Part { text: string; en: string; kind: 'word' | 'prefix' | 'suffix' | 'link' }
 export interface Breakdown { parts: Part[]; literal?: string }
 
-const ARTICLE = /^(der|die|das|el|la|los|las|le|la|les|l['’])\s*/i;
+const ARTICLE = LANG === 'it' ? /^(il|lo|la|i|gli|le|l['’])\s*/i : /^(der|die|das|el|la|los|las|le|la|les|l['’])\s*/i;
 /** "the letter / the mail" → "letter": the short meaning used inside a breakdown. */
 const short = (en: string) => en.replace(/\([^)]*\)/g, '').split(/\s*[/;,]\s*/)[0].replace(/^(the|a|an|to)\s+/i, '').trim();
-const VERB_END: Record<string, RegExp> = { de: /(en|n)$/, es: /(ar|er|ir)$/, fr: /(er|ir|re)$/, ru: /(ть|ти|чь)(ся)?$/ };
+const VERB_END: Record<string, RegExp> = { de: /(en|n)$/, es: /(ar|er|ir)$/, fr: /(er|ir|re)$/, ru: /(ть|ти|чь)(ся)?$/, it: /(are|ere|ire)(si)?$/ };
 
 let lexicon: Map<string, string> | null = null;
 /** Parts that are nouns (written with a capital in German). */

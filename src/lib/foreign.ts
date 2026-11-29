@@ -16,7 +16,7 @@ off only own still too both either neither whole part parts example examples sen
 literally often always never sometimes usually here's it's that's don't doesn't can't isn't`.split(/\s+/));
 
 /** Words that are English but also very common in the language being learned. */
-const SHARED: Record<string, string[]> = { de: ['am', 'in', 'an', 'so', 'was', 'bad', 'will', 'also', 'bin', 'hat', 'die', 'man', 'war'], es: ['a', 'no', 'me', 'has', 'son', 'come', 'he', 'mean'], fr: ['a', 'on', 'as', 'est', 'me', 'te', 'son', 'pas', 'font'] };
+const SHARED: Record<string, string[]> = { de: ['am', 'in', 'an', 'so', 'was', 'bad', 'will', 'also', 'bin', 'hat', 'die', 'man', 'war'], es: ['a', 'no', 'me', 'has', 'son', 'come', 'he', 'mean'], fr: ['a', 'on', 'as', 'est', 'me', 'te', 'son', 'pas', 'font'], it: ['a', 'e', 'i', 'in', 'come', 'per', 'con', 'me', 'te', 'sono', 'no', 'mi', 'ti', 'pane', 'casa'] };
 const isEnglish = (w: string) => EN.has(w) && !(SHARED[LANG] ?? []).includes(w);
 
 const words = (s: string) => s.toLowerCase().match(/\p{L}+(?:['’]\p{L}+)?/gu) ?? [];

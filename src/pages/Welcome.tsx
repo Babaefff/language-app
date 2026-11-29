@@ -152,13 +152,16 @@ export function Welcome() {
   }
 
   if (step.name === 'result') {
+    const all = step.passed >= cps.length;
     const start = startUnit(step.passed, cps) ?? UNITS[UNITS.length - 1];
     const known = step.passed;
     return (
       <div className="page narrow welcome">
-        <h1>{known === 0 ? 'Start from the beginning 🌱' : `Your level: ${start.level}`}</h1>
+        <h1>{known === 0 ? 'Start from the beginning 🌱' : all ? `You know all of ${start.level} 🎉` : `Your level: ${start.level}`}</h1>
         {known === 0 ? (
           <p>The first lessons will build a strong base. You’ll move fast through anything you already know.</p>
+        ) : all ? (
+          <p>You know the words and sentences of every lesson in the course so far. We suggest the last lesson to check yourself, then the grammar lessons and readings.</p>
         ) : (
           <p>You know the words and sentences of the first {lessonNo(start.id) - 1} lessons. We suggest starting at <strong>lesson {lessonNo(start.id)}: {start.title}</strong> ({start.level}).</p>
         )}

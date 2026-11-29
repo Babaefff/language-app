@@ -14,6 +14,7 @@ const INTRO: Record<string, string> = {
   es: 'An accent can make another word. Write it — without it, the answer is a different word.',
   de: 'Two dots (Umlaut) can make another word. Write them — without them, the answer is a different word.',
   fr: 'An accent can make another word. Write it — without it, the answer is a different word.',
+  it: 'An accent can make another word. Write it — without it, the answer is a different word (e = and, è = is).',
 };
 
 /** "Watch the accent": each pair with both meanings, so the learner knows before being asked. */

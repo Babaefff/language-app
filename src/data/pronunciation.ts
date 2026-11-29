@@ -252,4 +252,54 @@ const RU: PronSection[] = [
   },
 ];
 
-export const PRONUNCIATION: PronSection[] = LANG === 'de' ? DE : LANG === 'fr' ? FR : LANG === 'ru' ? RU : ES;
+const IT: PronSection[] = [
+  {
+    title: 'Vowels: always pure, always said',
+    intro: 'Italian has five vowels, and every one is pronounced, even at the end of a word. No vowel is ever silent.',
+    items: [
+      { spelling: 'a e i o u', sound: 'short and clear: "ah, eh, ee, oh, oo"', tip: 'Never glide them like English "go" or "day": say pane as "pah-neh".', examples: [['pane', 'bread'], ['vino', 'wine'], ['luna', 'moon']] },
+      { spelling: 'final vowel', sound: 'always heard', tip: 'It carries the grammar: alto / alta / alti / alte all sound different.', examples: [['alto', 'tall (m)'], ['alta', 'tall (f)'], ['alti', 'tall (plural)']] },
+      { spelling: 'è / é', sound: 'è is an open "e" (bed), é a closed "e" (say)', examples: [['è', 'is'], ['caffè', 'coffee'], ['perché', 'why / because']] },
+    ],
+  },
+  {
+    title: 'c and g: hard or soft',
+    intro: 'The letter after c or g decides the sound. Learn this once and you can read any word.',
+    items: [
+      { spelling: 'c + a, o, u', sound: 'hard "k"', examples: [['casa', 'house'], ['come', 'how'], ['cucina', 'kitchen']] },
+      { spelling: 'c + e, i', sound: 'soft "ch" as in church', examples: [['cena', 'dinner'], ['ciao', 'hi'], ['dieci', 'ten']] },
+      { spelling: 'ch + e, i', sound: 'hard "k" again (the h keeps it hard)', examples: [['che', 'what / that'], ['chiesa', 'church'], ['anche', 'also']] },
+      { spelling: 'g + a, o, u / gh', sound: 'hard "g" as in go', examples: [['gatto', 'cat'], ['gola', 'throat'], ['spaghetti', 'spaghetti']] },
+      { spelling: 'g + e, i', sound: 'soft "j" as in jam', examples: [['gelato', 'ice cream'], ['giorno', 'day'], ['oggi', 'today']] },
+    ],
+  },
+  {
+    title: 'Special combinations',
+    intro: 'A few letter groups have their own sound.',
+    items: [
+      { spelling: 'gli', sound: 'like "lli" in million', examples: [['figlio', 'son'], ['moglie', 'wife'], ['famiglia', 'family']] },
+      { spelling: 'gn', sound: 'like "ny" in canyon', examples: [['bagno', 'bathroom'], ['signora', 'madam'], ['insegnante', 'teacher']] },
+      { spelling: 'sc + e, i', sound: '"sh" as in shoe', examples: [['pesce', 'fish'], ['uscire', 'to go out'], ['capisco', 'I understand (sc + o = sk)']] },
+      { spelling: 'h', sound: 'always silent', examples: [['ho', 'I have'], ['hanno', 'they have'], ['hotel', 'hotel']] },
+      { spelling: 'z', sound: '"ts" or "dz"', examples: [['pizza', 'pizza'], ['grazie', 'thank you'], ['zio', 'uncle']] },
+    ],
+  },
+  {
+    title: 'Double consonants',
+    intro: 'A double consonant is held longer, and it can change the word.',
+    items: [
+      { spelling: 'tt, ll, nn, pp…', sound: 'hold the consonant a moment longer', tip: 'Like the two t’s in "hot tea".', examples: [['notte', 'night'], ['bello', 'beautiful'], ['anno', 'year']] },
+      { spelling: 'single vs double', sound: 'a different word', examples: [['nonna', 'grandmother'], ['nona', 'ninth'], ['caro', 'dear / expensive']] },
+    ],
+  },
+  {
+    title: 'Stress',
+    intro: 'Most words are stressed on the second-to-last syllable. A written accent shows a stressed last syllable.',
+    items: [
+      { spelling: 'most words', sound: 'stress the second-to-last syllable', examples: [['ragazzo', 'boy: ra-GAZ-zo'], ['amico', 'friend: a-MI-co'], ['parlare', 'to speak: par-LA-re']] },
+      { spelling: 'final à è ì ò ù', sound: 'stress the last syllable', examples: [['città', 'city'], ['però', 'but'], ['lunedì', 'Monday']] },
+    ],
+  },
+];
+
+export const PRONUNCIATION: PronSection[] = LANG === 'de' ? DE : LANG === 'fr' ? FR : LANG === 'ru' ? RU : LANG === 'it' ? IT : ES;

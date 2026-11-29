@@ -19,9 +19,9 @@ export function Course() {
           <section key={level} className="level">
             <div className="level-head">
               <h2><span className={`badge ${level}`}>{level}</span> {LEVEL_INFO[level].name}</h2>
-              <span className="muted small">{done}/{units.length} units</span>
+              <span className="muted small">{units.length ? `${done}/${units.length} units` : 'Coming soon'}</span>
             </div>
-            <p className="muted small">{L.levels[level]}</p>
+            <p className="muted small">{L.levels[level]}{!units.length && ` ${L.name} ${level} lessons are being written and will appear here.`}</p>
             <div className="unit-list">
               {units.map((u) => {
                 const steps = STEPS.filter((_, i) => p.steps[`${u.id}:${i}`] !== undefined).length;

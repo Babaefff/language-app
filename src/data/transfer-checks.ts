@@ -13,6 +13,10 @@ export const TRANSFER_CHECKS: Record<LangId, { unitId: string; en: string; answe
     { unitId: 'fr-a1-01', en: 'Good evening, madam. Thank you.', answer: 'Bonsoir, madame. Merci.' },
     { unitId: 'fr-a1-01', en: 'Hello, sir. See you soon.', answer: 'Bonjour, monsieur. À bientôt.' },
   ],
+  it: [
+    { unitId: 'it-a1-01', en: 'Good evening, madam. Thank you.', answer: 'Buonasera, signora. Grazie.' },
+    { unitId: 'it-a1-01', en: 'Hello, sir. See you soon.', answer: 'Buongiorno, signore. A presto.' },
+  ],
   ru: [
     { unitId: 'ru-a1-01', en: 'Good evening, my name is Alex.', answer: 'Добрый вечер, меня зовут Алекс.' },
     { unitId: 'ru-a1-01', en: 'Thank you, goodbye.', answer: 'Спасибо, до свидания.' },

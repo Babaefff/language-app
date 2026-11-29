@@ -407,7 +407,7 @@ function feedbackFor(input: string, expected: string, accept: string[] = [], typ
     })(),
     c.typo && t('One small slip in the spelling — the rest is right.'),
     c.nearMiss && t('Almost — just one letter off. Look at the spelling and it’ll come back soon.'),
-    c.accent && t(LANG === 'de' ? 'Watch the special letters (ä ö ü ß).' : LANG === 'fr' ? 'Watch the accents (é è ê à ç ô…).' : LANG === 'ru' ? 'Watch the soft sign ь and the accents.' : 'Watch the accents (á é í ó ú ñ ü).'),
+    c.accent && t(LANG === 'de' ? 'Watch the special letters (ä ö ü ß).' : LANG === 'fr' ? 'Watch the accents (é è ê à ç ô…).' : LANG === 'ru' ? 'Watch the soft sign ь and the accents.' : LANG === 'it' ? 'Watch the accents (à è é ì ò ù).' : 'Watch the accents (á é í ó ú ñ ü).'),
     c.letterCase && t(LANG === 'de' ? 'Watch the capitals: nouns and Sie start with a capital letter.' : 'Watch the capital letters.'),
     c.article && t('Remember the article.'),
   ].filter(Boolean);

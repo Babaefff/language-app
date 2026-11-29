@@ -2,7 +2,7 @@
 -- Run this once in Supabase: SQL Editor → New query → paste → Run.
 create table if not exists public.progress (
   user_id uuid not null references auth.users (id) on delete cascade,
-  lang text not null check (lang in ('es', 'de', 'fr', 'ru')),
+  lang text not null check (lang in ('es', 'de', 'fr', 'ru', 'it')),
   data jsonb not null,
   updated_at timestamptz not null default now(),
   primary key (user_id, lang)
@@ -11,7 +11,7 @@ create table if not exists public.progress (
 -- Row Level Security: every user can read and change only their own rows.
 -- Re-runnable: lets existing tables accept new course languages.
 alter table public.progress drop constraint if exists progress_lang_check;
-alter table public.progress add constraint progress_lang_check check (lang in ('es', 'de', 'fr', 'ru'));
+alter table public.progress add constraint progress_lang_check check (lang in ('es', 'de', 'fr', 'ru', 'it'));
 
 alter table public.progress enable row level security;
 
@@ -47,7 +47,7 @@ grant execute on function public.delete_my_account() to authenticated;
 create table if not exists public.feedback (
   id uuid primary key default gen_random_uuid(),
   user_id uuid not null references auth.users (id) on delete cascade,
-  lang text not null check (lang in ('es', 'de', 'fr', 'ru')),
+  lang text not null check (lang in ('es', 'de', 'fr', 'ru', 'it')),
   -- Where it happened: route (e.g. /unit/de-a1-01), lesson title, the exercise shown, the answer typed.
   context jsonb not null default '{}'::jsonb,
   category text not null check (category in ('wrong', 'translation', 'audio', 'typo', 'unclear', 'other')),
@@ -126,7 +126,7 @@ grant execute on function public.feedback_mark_seen(uuid) to authenticated;
 -- ============================================================================================
 create table if not exists public.personal_sets (
   id uuid primary key default gen_random_uuid(),
-  lang text not null check (lang in ('es', 'de', 'fr', 'ru')),
+  lang text not null check (lang in ('es', 'de', 'fr', 'ru', 'it')),
   title text not null check (char_length(title) <= 200),
   -- Lessons (words, sentences, notes) and tests, in the format described in README.
   content jsonb not null,
@@ -236,3 +236,13 @@ begin
 end $$;
 revoke all on function public.admin_learners() from public, anon;
 grant execute on function public.admin_learners() to authenticated;
+
+-- ============================================================================================
+-- Italian (added later): lets every table accept lang = 'it'. Re-runnable.
+-- ============================================================================================
+alter table public.progress drop constraint if exists progress_lang_check;
+alter table public.progress add constraint progress_lang_check check (lang in ('es', 'de', 'fr', 'ru', 'it'));
+alter table public.feedback drop constraint if exists feedback_lang_check;
+alter table public.feedback add constraint feedback_lang_check check (lang in ('es', 'de', 'fr', 'ru', 'it'));
+alter table public.personal_sets drop constraint if exists personal_sets_lang_check;
+alter table public.personal_sets add constraint personal_sets_lang_check check (lang in ('es', 'de', 'fr', 'ru', 'it'));

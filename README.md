@@ -58,10 +58,12 @@ iOS works the same way (`@capacitor/ios`), but it needs a Mac with Xcode. The ap
 
 ## Languages
 
-Pick the language in the header (🇪🇸 Spanish / 🇩🇪 German). Each language keeps its own progress.
+Pick the language in the header (🇪🇸 Spanish, 🇩🇪 German, 🇫🇷 French, 🇷🇺 Russian, 🇮🇹 Italian). Each language keeps its own progress.
 
 - **Spanish:** A1 → B1 (`src/data/*.ts`)
 - **German:** A1–B1, with 1,003 words, 29 grammar lessons and 14 readings (`src/data/de/`). Its own verb engine is in `src/lib/conjugate-de.ts`; it covers present, Perfekt, Präteritum, Futur, Konjunktiv II and imperative, including vowel changes and separable verbs.
+
+- **Italian:** A1 so far: 21 lessons, 9 grammar lessons, 6 readings, 5 public-domain songs and the A1 mock exam (CILS format) (`src/data/it/`). A2 and B1 follow. Its verb engine is `src/lib/conjugate-it.ts` (present, passato prossimo with essere/avere, imperfetto, futuro, condizionale, congiuntivo, imperativo; -care/-gare and -iare spellings, -isc- verbs, reflexives). Accounts need the "Italian" section of `supabase/schema.sql` run once.
 
 Scripts choose the language with `HABLO_LANG=de`.
 

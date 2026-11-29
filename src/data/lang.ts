@@ -3,7 +3,7 @@
  * app so every module picks up the matching course (each language keeps its own progress).
  * Scripts and tests choose with the HABLO_LANG environment variable.
  */
-export type LangId = 'es' | 'de' | 'fr' | 'ru';
+export type LangId = 'es' | 'de' | 'fr' | 'ru' | 'it';
 
 export interface LangInfo {
   id: LangId;
@@ -56,6 +56,15 @@ export const LANGS: Record<LangId, LangInfo> = {
       B1: 'Plans, opinions, society and media: the conditional, participles, complex sentences.',
     },
   },
+  it: {
+    id: 'it', name: 'Italian', native: 'Italiano', flag: '🇮🇹', tts: 'it-IT', hello: 'Ciao!', wordOfDay: 'Parola del giorno',
+    keys: ['à', 'è', 'é', 'ì', 'ò', 'ù'],
+    levels: {
+      A1: 'Greetings, numbers, family, home, food, daily routine, il/la, essere and avere and the present tense.',
+      A2: 'Shopping, health, travel and talking about the past: passato prossimo and imperfetto.',
+      B1: 'Plans, advice, wishes and opinions: the future, the conditional and the congiuntivo.',
+    },
+  },
 };
 
 const STORAGE_KEY = 'hablo:lang';
@@ -65,7 +74,7 @@ function detect(): LangId {
     const env = typeof process !== 'undefined' ? process.env?.HABLO_LANG : undefined;
     const stored = typeof window !== 'undefined' ? window.localStorage.getItem(STORAGE_KEY) : null;
     const v = env ?? stored;
-    return v === 'de' || v === 'fr' || v === 'ru' ? v : 'es';
+    return v === 'de' || v === 'fr' || v === 'ru' || v === 'it' ? v : 'es';
   } catch {
     return 'es';
   }

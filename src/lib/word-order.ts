@@ -45,7 +45,7 @@ export function otherOrders(sentence: string): string[] {
       }
     }
   } else {
-    const lower = (w: string) => (LANG === 'fr' || LANG === 'es' || LANG === 'ru') && !/^[A-ZÁÉÍÓÚÑÀÂÇÈÊËÎÏÔÛÙÜŒА-ЯЁ]{2,}$/.test(w) ? w.charAt(0).toLowerCase() + w.slice(1) : w;
+    const lower = (w: string) => (LANG === 'fr' || LANG === 'es' || LANG === 'ru' || LANG === 'it') && !/^[A-ZÁÉÍÓÚÑÀÂÇÈÊËÎÏÔÛÙÜŒА-ЯЁ]{2,}$/.test(w) ? w.charAt(0).toLowerCase() + w.slice(1) : w;
     for (let f = 1; f <= 3 && f < toks.length - 1; f++) {
       out.add(finish([...toks.slice(f), lower(toks[0]), ...toks.slice(1, f)]));
       const tail = toks.slice(toks.length - f);

@@ -54,8 +54,21 @@ const FR: AccentPair[] = [
   ['parlé', 'spoken (j’ai parlé)', 'parle', 'speak / speaks (je parle)'],
 ];
 
+const IT: AccentPair[] = [
+  ['è', 'is (lei è italiana)', 'e', 'and'],
+  ['dà', 'gives (lui dà)', 'da', 'from / at someone’s place'],
+  ['là', 'there', 'la', 'the (feminine) / her'],
+  ['lì', 'there', 'li', 'them'],
+  ['sì', 'yes', 'si', 'oneself (si chiama)'],
+  ['né', 'nor (né … né)', 'ne', 'of it / some'],
+  ['tè', 'tea', 'te', 'you (after a preposition: per te)'],
+  ['papà', 'dad', 'papa', 'pope'],
+  ['però', 'but / however', 'pero', 'pear tree'],
+  ['città', 'city', 'citta', '(not a word: città always has its accent)'],
+];
+
 /** Russian: ё is often written as е and the app accepts both; no pairs to warn about. */
-const PAIRS: Record<string, AccentPair[]> = { es: ES, de: DE, fr: FR, ru: [] };
+const PAIRS: Record<string, AccentPair[]> = { es: ES, de: DE, fr: FR, ru: [], it: IT };
 
 export const accentPairs = (): AccentPair[] => PAIRS[LANG] ?? [];
 

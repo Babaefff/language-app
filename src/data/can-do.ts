@@ -4,6 +4,28 @@
  * they can actually do, not just points. Word sets get a generated line (see canDoFor).
  */
 const CAN_DO: Record<string, string> = {
+  // Italian
+  'it-a1-01': 'greet people, introduce yourself and say goodbye politely',
+  'it-a1-02': 'count to thirty and say how old you are',
+  'it-a1-03': 'talk about your family and say where you live',
+  'it-a1-04': 'describe people and things with simple adjectives',
+  'it-a1-05': 'describe your home and say what there is',
+  'it-a1-06': 'talk about meals and say what you like to eat and drink',
+  'it-a1-07': 'describe your daily routine',
+  'it-a1-08': 'find places in town and follow simple directions',
+  'it-a1-09': 'talk about your hobbies and what you like doing',
+  'it-a1-10': 'talk about days, seasons and the weather',
+  'it-a1-11': 'say where you are from and which languages you speak',
+  'it-a1-12': 'say what you do and where you work',
+  'it-a1-13': 'ask who, what, where, when, how and why',
+  'it-a1-14': 'say what you can, want and have to do, and order politely',
+  'it-a1-15': 'ask for prices and understand numbers up to a thousand',
+  'it-a1-16': 'describe clothes and colours and ask for your size',
+  'it-a1-17': 'say what hurts and how you feel',
+  'it-a1-18': 'ask for help in class: repeat, slower, what does it mean',
+  'it-a1-19': 'ask and tell the time and understand timetables',
+  'it-a1-20': 'buy tickets and talk about getting around',
+  'it-a1-21': 'order a meal in a restaurant and ask for the bill',
   // Spanish
   'a1-01': 'greet people, introduce yourself and say goodbye politely',
   'a1-02': 'count to twenty and say how old you are',

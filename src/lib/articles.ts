@@ -7,6 +7,7 @@ const ARTS: Record<string, string[]> = {
   de: ['der', 'die', 'das', 'den', 'dem', 'des', 'ein', 'eine', 'einen', 'einem', 'einer', 'eines'],
   fr: ['le', 'la', 'les', "l'", 'un', 'une', 'des', 'du', 'de', "d'"],
   ru: [],
+  it: ['il', 'lo', 'la', "l'", 'i', 'gli', 'le', 'un', 'uno', 'una', "un'"],
 };
 
 const WHY: Record<string, { extra: string; missing: string }> = {
@@ -17,6 +18,10 @@ const WHY: Record<string, { extra: string; missing: string }> = {
   de: {
     extra: 'No article here: for something in general or an amount you don’t count, German uses none — ich trinke Wasser, ich esse kein Fleisch. With an article it means one specific thing (das Wasser = the water).',
     missing: 'German needs an article here: a single countable thing almost always has der / die / das or ein / eine — ich habe einen Bruder, das ist ein Hund.',
+  },
+  it: {
+    extra: 'No article here: after a negation or for an amount you don’t count, Italian can leave it out — non mangio carne, bevo acqua. And no article after essere for jobs: è medico.',
+    missing: 'Italian nouns almost always need an article: il / la / i / le for things in general (mi piace il caffè), un / una for one of something (ho un fratello).',
   },
   fr: {
     extra: 'After a negation or an amount, French uses just de: je ne mange pas de viande, beaucoup de pain. And no article after être for jobs: il est médecin.',

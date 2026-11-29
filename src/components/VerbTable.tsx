@@ -9,12 +9,12 @@ import { speak } from '../lib/speech';
  * Teaching table: one column per verb, stems in plain text, endings coloured, and stems that
  * changed (pienso, tuve…) highlighted so patterns such as the "boot" shape jump out.
  */
-const PICK = <T,>(es: T, de: T, fr: T, ru: T) => (LANG === 'de' ? de : LANG === 'fr' ? fr : LANG === 'ru' ? ru : es);
-const LABELS = PICK(['yo', 'tú', 'él / ella', 'nosotros', 'vosotros', 'ellos / ellas'], ['ich', 'du', 'er / sie / es', 'wir', 'ihr', 'sie / Sie'], ["je / j'", 'tu', 'il / elle / on', 'nous', 'vous', 'ils / elles'], ['я', 'ты', 'он / она', 'мы', 'вы', 'они']);
-const LABELS_IMP = PICK(['', 'tú', 'usted', 'nosotros', 'vosotros', 'ustedes'], ['', 'du', 'Sie', 'wir', 'ihr', ''], ['', 'tu', '', 'nous', 'vous', ''], ['', 'ты', '', '', 'вы', '']);
+const PICK = <T,>(es: T, de: T, fr: T, ru: T, it: T) => (LANG === 'de' ? de : LANG === 'fr' ? fr : LANG === 'ru' ? ru : LANG === 'it' ? it : es);
+const LABELS = PICK(['yo', 'tú', 'él / ella', 'nosotros', 'vosotros', 'ellos / ellas'], ['ich', 'du', 'er / sie / es', 'wir', 'ihr', 'sie / Sie'], ["je / j'", 'tu', 'il / elle / on', 'nous', 'vous', 'ils / elles'], ['я', 'ты', 'он / она', 'мы', 'вы', 'они'], ['io', 'tu', 'lui / lei', 'noi', 'voi', 'loro']);
+const LABELS_IMP = PICK(['', 'tú', 'usted', 'nosotros', 'vosotros', 'ustedes'], ['', 'du', 'Sie', 'wir', 'ihr', ''], ['', 'tu', '', 'nous', 'vous', ''], ['', 'ты', '', '', 'вы', ''], ['', 'tu', '', 'noi', 'voi', '']);
 /** Phone-width abbreviations so three verb columns fit without sideways scrolling. */
-const TINY = PICK(['yo', 'tú', 'él', 'nos.', 'vos.', 'ellos'], ['ich', 'du', 'er', 'wir', 'ihr', 'sie'], ['je', 'tu', 'il', 'nous', 'vous', 'ils'], ['я', 'ты', 'он', 'мы', 'вы', 'они']);
-const TINY_IMP = PICK(['', 'tú', 'Ud.', 'nos.', 'vos.', 'Uds.'], ['', 'du', 'Sie', 'wir', 'ihr', ''], ['', 'tu', '', 'nous', 'vous', ''], ['', 'ты', '', '', 'вы', '']);
+const TINY = PICK(['yo', 'tú', 'él', 'nos.', 'vos.', 'ellos'], ['ich', 'du', 'er', 'wir', 'ihr', 'sie'], ['je', 'tu', 'il', 'nous', 'vous', 'ils'], ['я', 'ты', 'он', 'мы', 'вы', 'они'], ['io', 'tu', 'lui', 'noi', 'voi', 'loro']);
+const TINY_IMP = PICK(['', 'tú', 'Ud.', 'nos.', 'vos.', 'Uds.'], ['', 'du', 'Sie', 'wir', 'ihr', ''], ['', 'tu', '', 'nous', 'vous', ''], ['', 'ты', '', '', 'вы', ''], ['', 'tu', '', 'noi', 'voi', '']);
 /** Russian past and conditional change by gender and number, not person. */
 const GENDER = ['он (m)', 'она (f)', 'оно (n)', 'они (pl)', '', ''];
 const GENDER_TINY = ['он', 'она', 'оно', 'они', '', ''];

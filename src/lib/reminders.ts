@@ -10,10 +10,10 @@ import { weekLine, weekSummary } from './weekly';
  * opened or closed, so the numbers stay right. Today is skipped once you have practised.
  */
 const DAYS = 7;
-const BASE: Record<string, number> = { es: 10, de: 20, fr: 30, ru: 40 };
+const BASE: Record<string, number> = { es: 10, de: 20, fr: 30, ru: 40, it: 50 };
 const base = () => BASE[LANG] ?? 90;
 /** The single repeating reminder of older app versions (ids 1–4): replaced by these. */
-const OLD_ID: Record<string, number> = { es: 1, de: 2, fr: 3, ru: 4 };
+const OLD_ID: Record<string, number> = { es: 1, de: 2, fr: 3, ru: 4, it: 5 };
 
 /** Words left in the personal word drill (set by the personal tab), for the reminder text. */
 const DRILL_KEY = `hablo:drill-left:${LANG}`;

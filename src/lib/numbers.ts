@@ -16,6 +16,10 @@ const UNITS_FR = ['zéro', '', 'deux', 'trois', 'quatre', 'cinq', 'six', 'sept',
 const TENS_FR = ['', '', 'vingt', 'trente', 'quarante', 'cinquante', 'soixante'];
 const ONE_FR = ['', 'un', 'deux', 'trois', 'quatre', 'cinq', 'six', 'sept', 'huit', 'neuf'];
 
+const UNITS_IT = ['zero', '', 'due', 'tre', 'quattro', 'cinque', 'sei', 'sette', 'otto', 'nove', 'dieci', 'undici', 'dodici', 'tredici', 'quattordici', 'quindici', 'sedici', 'diciassette', 'diciotto', 'diciannove'];
+const TENS_IT = ['', '', 'venti', 'trenta', 'quaranta', 'cinquanta', 'sessanta', 'settanta', 'ottanta', 'novanta'];
+const ONE_IT = ['', 'uno', 'due', 'tré', 'quattro', 'cinque', 'sei', 'sette', 'otto', 'nove'];
+
 const UNITS_RU = ['ноль', 'один', 'два', 'три', 'четыре', 'пять', 'шесть', 'семь', 'восемь', 'девять', 'десять', 'одиннадцать', 'двенадцать', 'тринадцать', 'четырнадцать', 'пятнадцать', 'шестнадцать', 'семнадцать', 'восемнадцать', 'девятнадцать'];
 const TENS_RU = ['', '', 'двадцать', 'тридцать', 'сорок', 'пятьдесят', 'шестьдесят', 'семьдесят', 'восемьдесят', 'девяносто'];
 
@@ -47,6 +51,18 @@ function table(lang: string): [string, number][] {
     add('quatre-vingts', 80); add('quatre-vingt', 80);
     for (let u = 1; u <= 19; u++) add(`quatre-vingt-${u === 1 ? 'un' : UNITS_FR[u]}`, 80 + u);
     add('cent', 100);
+  } else if (lang === 'it') {
+    UNITS_IT.forEach((w, n) => add(w, n));
+    for (let t = 2; t <= 9; t++) {
+      add(TENS_IT[t], t * 10);
+      // venti + uno → ventuno, venti + otto → ventotto (the vowel drops); ventitré takes an accent.
+      for (let u = 1; u <= 9; u++) {
+        const tens = u === 1 || u === 8 ? TENS_IT[t].slice(0, -1) : TENS_IT[t];
+        add(tens + ONE_IT[u], t * 10 + u);
+        if (u === 3) add(tens + 'tre', t * 10 + 3);
+      }
+    }
+    add('cento', 100);
   } else if (lang === 'ru') {
     UNITS_RU.forEach((w, n) => add(w, n));
     for (let t = 2; t <= 9; t++) { add(TENS_RU[t], t * 10); for (let u = 1; u <= 9; u++) add(`${TENS_RU[t]} ${UNITS_RU[u]}`, t * 10 + u); }

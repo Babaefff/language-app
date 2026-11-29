@@ -43,7 +43,7 @@ export function validateContent(v: unknown): { ok: true; title: string; lang: st
   const o = v as Record<string, unknown>;
   if (!o || typeof o !== 'object') return { ok: false, error: 'The file is not a JSON object.' };
   if (typeof o.title !== 'string' || !o.title) return { ok: false, error: 'Missing "title".' };
-  if (!['es', 'de', 'fr', 'ru'].includes(o.lang as string)) return { ok: false, error: '"lang" must be es, de, fr or ru.' };
+  if (!['es', 'de', 'fr', 'ru', 'it'].includes(o.lang as string)) return { ok: false, error: '"lang" must be es, de, fr, ru or it.' };
   const lessons = Array.isArray(o.lessons) ? o.lessons : [];
   const tests = Array.isArray(o.tests) ? o.tests : [];
   if (!lessons.length && !tests.length) return { ok: false, error: 'No "lessons" and no "tests".' };

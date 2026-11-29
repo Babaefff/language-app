@@ -1,0 +1,42 @@
+/** Italian small words and forms not in the word lists, so every word in a sentence can be tapped. */
+export const SMALL_IT: Record<string, string> = {
+  // Articles
+  il: 'the', lo: 'the / it', la: 'the / her / it', "l'": 'the', i: 'the (plural)', gli: 'the (plural) / to him / to them', le: 'the (plural) / to her',
+  un: 'a / an', uno: 'a / an / one', una: 'a / an / one', "un'": 'a / an',
+  // Prepositions and joined forms
+  a: 'to / at / in', in: 'in / to / by', di: 'of / from', da: 'from / at someone’s / since', su: 'on / up', per: 'for / to', con: 'with', tra: 'between / in (time)', fra: 'between / in (time)',
+  al: 'to the / at the (a + il)', allo: 'to the (a + lo)', alla: 'to the / at the (a + la)', "all'": 'to the / at the (a + l’)', ai: 'to the (a + i)', agli: 'to the (a + gli)', alle: 'to the / at (a + le)',
+  nel: 'in the (in + il)', nello: 'in the (in + lo)', nella: 'in the (in + la)', "nell'": 'in the (in + l’)', nei: 'in the (in + i)', negli: 'in the (in + gli)', nelle: 'in the (in + le)',
+  del: 'of the / some (di + il)', dello: 'of the / some (di + lo)', della: 'of the / some (di + la)', "dell'": 'of the (di + l’)', dei: 'of the / some (di + i)', degli: 'of the (di + gli)', delle: 'of the / some (di + le)',
+  dal: 'from the (da + il)', dallo: 'from the (da + lo)', dalla: 'from the (da + la)', "dall'": 'from the (da + l’)', dai: 'from the (da + i) / come on', dalle: 'from the (da + le)',
+  sul: 'on the (su + il)', sulla: 'on the (su + la)', "d'": 'of (di)',
+  // Pronouns
+  io: 'I', tu: 'you', lui: 'he / him', lei: 'she / her', 'Lei': 'you (formal)', noi: 'we / us', voi: 'you (plural)', loro: 'they / them',
+  mi: 'me / myself / to me', ti: 'you / yourself / to you', si: 'himself / herself / oneself', ci: 'us / ourselves / there', vi: 'you / yourselves',
+  me: 'me', te: 'you', sé: 'himself / herself', ne: 'of it / some',
+  // Possessives
+  mio: 'my', mia: 'my', miei: 'my (plural)', mie: 'my (plural)', tuo: 'your', tua: 'your', tuoi: 'your (plural)', tue: 'your (plural)',
+  suo: 'his / her / your (formal)', sua: 'his / her / your (formal)', suoi: 'his / her (plural)', sue: 'his / her (plural)', nostro: 'our', nostra: 'our', nostri: 'our (plural)', vostro: 'your (plural)', vostra: 'your (plural)',
+  // Little words
+  non: 'not', che: 'that / what / who / than', cosa: 'what / thing', più: 'more / most', meno: 'less / minus', troppo: 'too / too much', poco: 'little / not much',
+  "po'": 'a bit (un po’ = a little)', questo: 'this', questa: 'this', questi: 'these', queste: 'these', quello: 'that', quella: 'that', ancora: 'still / again / yet',
+  già: 'already', sempre: 'always', mai: 'never / ever', oppure: 'or', se: 'if', quindi: 'so / therefore', stasera: 'tonight / this evening', stamattina: 'this morning',
+  "c'è": 'there is', "c'": 'there (c’è = there is)', "dov'è": 'where is', "com'è": 'what is … like / how is', "cos'è": 'what is',
+  "vent'anni": 'twenty years (old)', "d'acqua": 'of water', "un'altra": 'another (one)',
+  // Forms and words used before their own lesson
+  ho: 'I have', hai: 'you have', ha: 'has', è: 'is', sono: 'I am / they are', sei: 'you are / six', siamo: 'we are', siete: 'you are (plural)',
+  sto: 'I am (stare: how I am)', stai: 'you are (stare: how you are)', sta: 'is (stare)', vado: 'I go', vai: 'you go', va: 'goes',
+  faccio: 'I do / I make', fai: 'you do', fa: 'does / makes (fa caldo = it’s hot)', piace: 'pleases (mi piace = I like)', piacciono: 'please (mi piacciono = I like, several things)',
+  chiamo: 'call (mi chiamo = my name is)', chiami: 'call (ti chiami = your name is)', chiama: 'calls / is called', può: 'can (you, formal) / he can', significa: 'means',
+  dice: 'says (come si dice = how do you say)', vorrei: 'I would like', parte: 'leaves (partire)', arriva: 'arrives', costa: 'costs', costano: 'cost (plural)',
+  mele: 'apples', ragazza: 'girl', ragazze: 'girls', ragazzo: 'boy', ragazzi: 'boys / young people', amica: 'friend (female)', amico: 'friend', amici: 'friends', persone: 'people',
+  // Names and places
+  marco: 'Marco (name)', anna: 'Anna (name)', paolo: 'Paolo (name)', luca: 'Luca (name)', giulia: 'Giulia (name)', sara: 'Sara (name)', maria: 'Maria (name)',
+  roma: 'Rome', milano: 'Milan', napoli: 'Naples', firenze: 'Florence', venezia: 'Venice', torino: 'Turin', bologna: 'Bologna', londra: 'London',
+  spaghetti: 'spaghetti', yoga: 'yoga', book: '“book” (the English word)',
+  // Parts of multi-word items in the lessons
+  anni: 'years (ho … anni = I am … years old)', solito: 'usual (di solito = usually)', destra: 'right (a destra = on the right)', sinistra: 'left (a sinistra = on the left)',
+  fine: 'end (il fine settimana = the weekend)', settimana: 'week', caldo: 'hot / heat (fa caldo = it’s hot)', freddo: 'cold (fa freddo = it’s cold)', favore: 'favour (per favore = please)',
+  nere: 'black (feminine plural)', mal: 'bad (mal di testa = headache)', ore: 'hours / o’clock', mezza: 'half (e mezza = half past)', quarto: 'quarter',
+  ritardo: 'delay (in ritardo = late)', orario: 'timetable (in orario = on time)', lavorare: 'to work', presto: 'soon / early (a presto = see you soon)',
+};

@@ -181,4 +181,43 @@ const RU: WritingPrompt[] = [
   },
 ];
 
-export const WRITING: WritingPrompt[] = LANG === 'de' ? DE : LANG === 'fr' ? FR : LANG === 'ru' ? RU : ES;
+const IT: WritingPrompt[] = [
+  {
+    id: 'it-w-me', level: 'A1', title: 'Introduce yourself', prompt: 'Write a short text about yourself for a language-exchange website.',
+    points: [{ text: 'Your name and age', keys: ['mi chiamo', 'anni'] }, { text: 'Where you are from and live', keys: ['sono di', 'abito'] }, { text: 'Your languages', keys: ['parlo', 'inglese', 'italiano'] }, { text: 'What you like', keys: ['mi piace', 'mi piacciono'] }],
+    words: [25, 50], units: ['it-a1-01', 'it-a1-11'],
+    model: "Ciao! Mi chiamo Tom e ho trenta anni. Sono di Londra, ma adesso abito a Bologna. Parlo inglese e un po' di italiano. Lavoro in un ufficio. Mi piace la musica e mi piacciono i film italiani. Vorrei parlare italiano con voi!",
+  },
+  {
+    id: 'it-w-family', level: 'A1', title: 'My family', prompt: 'Describe your family.',
+    points: [{ text: 'Who is in your family', keys: ['famiglia', 'madre', 'padre', 'fratello', 'sorella', 'genitori'] }, { text: 'Names and ages', keys: ['si chiama', 'anni'] }, { text: 'What they are like or do', keys: ['è', 'sono', 'lavora', 'simpatico', 'simpatica', 'alto', 'alta'] }, { text: 'Something you do together', keys: ['insieme', 'noi'] }],
+    words: [25, 50], units: ['it-a1-03', 'it-a1-04'],
+    model: "La mia famiglia non è molto grande. Mia madre si chiama Anna ed è medico. Mio padre si chiama Paolo e lavora in banca. Ho una sorella. Lei ha sedici anni ed è molto simpatica. La domenica mangiamo insieme in giardino.",
+  },
+  {
+    id: 'it-w-day', level: 'A1', title: 'My day', prompt: 'Describe a normal day: when you get up, what you do and when you go to bed.',
+    points: [{ text: 'Your morning', keys: ['mi alzo', 'mi sveglio', 'mattina', 'colazione'] }, { text: 'Work or study', keys: ['lavoro', 'studio', 'lezione', 'ufficio'] }, { text: 'Your evening', keys: ['sera', 'guardo', 'cena'] }, { text: 'Times', keys: ['alle', "all'una", 'ore'] }],
+    words: [30, 60], units: ['it-a1-07', 'it-a1-19'],
+    model: "Mi sveglio alle sette e mi alzo subito. Faccio colazione con un caffè e vado al lavoro in autobus. Lavoro dalle nove alle cinque. La sera preparo la cena e guardo un film. Vado a letto alle undici.",
+  },
+  {
+    id: 'it-w-town', level: 'A1', title: 'My town', prompt: 'Describe the town where you live.',
+    points: [{ text: 'Where it is and how big', keys: ['città', 'grande', 'piccola', 'vicino'] }, { text: 'What there is', keys: ["c'è", 'ci sono', 'museo', 'piazza', 'negozi'] }, { text: 'Your favourite place', keys: ['mi piace', 'preferito', 'bar'] }],
+    words: [30, 60], units: ['it-a1-05', 'it-a1-08'],
+    model: "Abito a Bath, una piccola città vicino a Bristol. Nel centro ci sono molti negozi, un museo e una bella piazza. C'è anche una stazione. Mi piace molto un piccolo bar vicino alla chiesa: il caffè è buono e la gente è simpatica.",
+  },
+  {
+    id: 'it-w-restaurant', level: 'A1', title: 'A message to a friend', prompt: 'Invite a friend to a restaurant: when, where and what you want to eat.',
+    points: [{ text: 'When', keys: ['sabato', 'domenica', 'stasera', 'alle'] }, { text: 'Where', keys: ['ristorante', 'vicino', 'piazza'] }, { text: 'What to eat', keys: ['pizza', 'pasta', 'pesce', 'mangiare'] }, { text: 'Ask if they can come', keys: ['vieni', 'puoi'] }],
+    words: [25, 50], units: ['it-a1-14', 'it-a1-21'],
+    model: "Ciao Giulia! Sabato sera vado a cena in un ristorante vicino alla piazza. Fanno una pizza molto buona e anche il pesce. Vuoi venire con me? Possiamo andare alle otto. Mi scrivi? A presto, Sam",
+  },
+  {
+    id: 'it-w-shopping', level: 'A1', title: 'Going shopping', prompt: 'Write about what you buy at the market or in the shops, and how much it costs.',
+    points: [{ text: 'Where you go', keys: ['mercato', 'supermercato', 'negozio'] }, { text: 'What you buy', keys: ['compro', 'prendo', 'pane', 'frutta', 'chilo'] }, { text: 'Prices', keys: ['euro', 'costa', 'caro', 'economico'] }],
+    words: [25, 50], units: ['it-a1-06', 'it-a1-15'],
+    model: "Il sabato mattina vado al mercato. Compro il pane, la frutta e un chilo di mele. Le mele costano due euro. Poi vado al supermercato e prendo il latte e il formaggio. Al mercato è tutto buono e non è caro.",
+  },
+];
+
+export const WRITING: WritingPrompt[] = LANG === 'de' ? DE : LANG === 'fr' ? FR : LANG === 'ru' ? RU : LANG === 'it' ? IT : ES;

@@ -1,6 +1,9 @@
 import { LANG } from '../data/lang';
 import { numbersToDigits } from './numbers';
-const ARTICLES = /^(?:(?:el|la|los|las|un|una|unos|unas|der|die|das|ein|eine|le|les|une|des)\s+|l['’])/;
+// Italian adds il / lo / gli / i / uno (only for Italian: in French "il" means "he").
+const ARTICLES = LANG === 'it'
+  ? /^(?:(?:il|lo|la|i|gli|le|un|uno|una)\s+|l['’]|un['’])/
+  : /^(?:(?:el|la|los|las|un|una|unos|unas|der|die|das|ein|eine|le|les|une|des)\s+|l['’])/;
 
 /** Lower-case, trim, drop punctuation, collapse spaces. Keeps accents. */
 export function normalize(s: string): string {
@@ -73,6 +76,12 @@ export function equivalentForm(s: string, lang: string = LANG): string {
     // "j' ai" with a stray space is "j'ai"; œ / æ typed as oe / ae.
     t = t.replace(/(?<![\p{L}])(j|l|d|n|m|t|s|c|qu|jusqu|lorsqu|puisqu)\s*[’‘ʼ´`'”“]\s+(?=\p{L})/giu, "$1'");
     t = t.replace(/œ/g, 'oe').replace(/Œ/g, 'Oe').replace(/æ/g, 'ae');
+  }
+  if (lang === 'it') {
+    // "l' amico" with a stray space is "l'amico"; e' / perche' typed for è / perché (an
+    // apostrophe for the accent, common on keyboards without à è ì ò ù). Not po' (= a bit).
+    t = t.replace(/(?<![\p{L}])(l|un|dell|all|dall|nell|sull|quest|quell|c|d|m|t|s|v)\s*'\s+(?=\p{L})/giu, "$1'");
+    t = t.replace(/(?<![\p{L}])(\p{L}*?)([aeiou])'(?![\p{L}])/giu, (m, pre: string, v: string) => (/^(po|di|fa|va|sta|da|mo|be)$/i.test(pre + v) ? m : pre + ({ a: 'à', e: 'è', i: 'ì', o: 'ò', u: 'ù', A: 'À', E: 'È', I: 'Ì', O: 'Ò', U: 'Ù' } as Record<string, string>)[v]));
   }
   if (lang === 'de') t = t.replace(/(\p{L}+)'s(?!\p{L})/gu, '$1 es').replace(/(?<!\p{L})(h)ab'?(?!\p{L})/giu, '$1abe');
   if (lang === 'ru') {

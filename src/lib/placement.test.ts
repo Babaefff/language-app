@@ -19,11 +19,12 @@ function run(cps: ReturnType<typeof checkpoints>, answerer: (q: ReturnType<typeo
   return cps.length;
 }
 
-describe.each(['es', 'de', 'fr', 'ru'] as const)('level test (%s)', (lang) => {
+describe.each(['es', 'de', 'fr', 'ru', 'it'] as const)('level test (%s)', (lang) => {
   it('asks sound questions at every checkpoint', async () => {
     await loadContent(lang);
     const cps = checkpoints(content().units);
-    expect(cps.length).toBe(9);
+    // Three checkpoints per level (Italian has A1 so far).
+    expect(cps.length).toBe(new Set(content().units.map((u) => u.level)).size * 3);
     cps.forEach((c, i) => {
       for (let n = 0; n < 5; n++) {
         const qs = questionsFor(c, i);
