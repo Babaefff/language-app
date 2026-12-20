@@ -39,6 +39,16 @@ export const SMALL_IT: Record<string, string> = {
   fine: 'end (il fine settimana = the weekend)', settimana: 'week', caldo: 'hot / heat (fa caldo = it’s hot)', freddo: 'cold (fa freddo = it’s cold)', favore: 'favour (per favore = please)',
   nere: 'black (feminine plural)', mal: 'bad (mal di testa = headache)', ore: 'hours / o’clock', mezza: 'half (e mezza = half past)', quarto: 'quarter',
   ritardo: 'delay (in ritardo = late)',
+  // B1
+  temperature: 'temperatures', problema: 'problem', raccolta: 'collection (raccolta differenziata = recycling)', differenziata: 'sorted (raccolta differenziata = recycling)',
+  dispiace: 'displeases (mi dispiace = I’m sorry; ti dispiace? = do you mind?)', posto: 'place (al posto tuo = if I were you)', idea: 'idea', ragione: 'reason (avere ragione = to be right)',
+  lungo: 'long', lunga: 'long', vantaggi: 'advantages', importante: 'important', anticipo: 'advance (con anticipo = in advance)', biblioteca: 'library', ad: 'to / at (a before a vowel)',
+  voce: 'voice (ad alta voce = loudly)', locali: 'places / premises (locali pubblici = public places)', pubblici: 'public', meglio: 'better', momento: 'moment', vacanza: 'holiday',
+  persona: 'person', cui: 'which / whom (after a preposition)', glielo: 'it to him / it to her', gliela: 'it to him / it to her', ve: 'to you (plural, before lo / la)',
+  diretta: 'live (in diretta)', sui: 'on the (su + i)', storia: 'story / history', "d'identità": 'of identity (carta d’identità = ID card)', firma: 'signature', codice: 'code (codice fiscale = tax code)',
+  fiscale: 'tax (adj.)', volo: 'flight', lenta: 'slow', principale: 'main', cibo: 'food', vita: 'life', quartiere: 'neighbourhood', tipici: 'typical', cannoli: 'cannoli (Sicilian pastries)',
+  solo: 'only / alone', stagione: 'season (di stagione = in season)', mondo: 'world', toscana: 'Tuscany', figurati: 'not at all / don’t mention it', vestiti: 'clothes',
+  avessi: 'I had (se avessi = if I had)', fossi: 'I were (se fossi = if I were)', potessi: 'I could (se potessi = if I could)', vincessi: 'you won (se vincessi = if you won)',
   // A2
   scorsa: 'last (la settimana scorsa)', scorso: 'last (il mese scorso)', tornati: 'came back (plural)', uscita: 'gone out (a woman)', restati: 'stayed (plural)', campagna: 'countryside',
   ogni: 'every', buonissima: 'very good', buonissimo: 'very good', rex: 'Rex (a dog’s name)', temporale: 'storm', delfino: 'dolphin', economia: 'economics', "quest'": 'this (before a vowel)',

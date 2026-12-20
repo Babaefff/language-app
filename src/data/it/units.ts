@@ -2,6 +2,7 @@ import { units } from '../build';
 import { ex } from './registry';
 import { IT_A1_MORE } from './units-more';
 import { IT_A2_UNITS, IT_A2_UNIT_LESSONS } from './a2';
+import { IT_B1_UNITS, IT_B1_UNIT_LESSONS } from './b1';
 
 /** Italian A1. Each note shows the forms its sentences use before (or where) they first appear. */
 const IT_A1_UNITS = units('A1', [
@@ -410,12 +411,13 @@ Days and months are written **without a capital**: *lunedì, gennaio*. Most days
   },
 ]);
 
-/** Every Italian unit: A1 and A2 (B1 follows). */
-export const IT_UNITS = [...IT_A1_UNITS, ...IT_A1_MORE, ...IT_A2_UNITS];
+/** Every Italian unit: A1 to B1. */
+export const IT_UNITS = [...IT_A1_UNITS, ...IT_A1_MORE, ...IT_A2_UNITS, ...IT_B1_UNITS];
 
 /** Grammar lessons that explain the grammar used in each unit. */
 export const IT_UNIT_LESSONS: Record<string, string[]> = {
   ...IT_A2_UNIT_LESSONS,
+  ...IT_B1_UNIT_LESSONS,
   'it-a1-01': ['it-g-essere-avere'],
   'it-a1-02': ['it-g-essere-avere'],
   'it-a1-03': ['it-g-articles', 'it-g-verbs'],

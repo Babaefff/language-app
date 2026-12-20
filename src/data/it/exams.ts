@@ -176,8 +176,92 @@ const A2: Exam = {
   ],
 };
 
+const B1: Exam = {
+  id: 'it-exam-b1', level: 'B1', title: 'Mock exam B1',
+  basedOn: 'Format of the CILS B1 (Università per Stranieri di Siena)',
+  modules: [
+    {
+      id: 'hoeren', title: 'Test di ascolto', titleEn: 'Listening', minutes: 30,
+      parts: [
+        {
+          title: 'Prova 1', plays: 2,
+          instructions: 'Ascolta i dialoghi e scegli la risposta giusta.',
+          instructionsEn: 'Listen to the dialogues and choose the right answer. Each plays twice.',
+          items: [
+            { audio: '– Hai deciso dove andrai in vacanza? – Non ancora. Mi piacerebbe andare in Grecia, ma forse resterò in Italia perché costa meno.', q: 'Perché forse resterà in Italia?', options: ['Costa meno.', 'Non ha le ferie.', 'Non le piace la Grecia.'], answer: 0 },
+            { audio: '– Secondo te, Marco accetterà il lavoro a Londra? – Penso di sì, anche se sua moglie preferirebbe restare qui.', q: 'Che cosa preferirebbe la moglie?', options: ['Restare in Italia', 'Andare a Londra', 'Cambiare lavoro'], answer: 0 },
+            { audio: '– Dottore, che cosa mi consiglia? – Dovrebbe camminare mezz\'ora al giorno e mangiare meno sale.', q: 'Il dottore consiglia di…', options: ['camminare e mangiare meno sale.', 'correre ogni giorno.', 'prendere una medicina.'], answer: 0 },
+            { audio: '– Ti dispiace se apro la finestra? – Figurati, anzi, fa proprio caldo qui.', q: 'La persona…', options: ['è d\'accordo.', 'ha freddo.', 'non vuole aprire.'], answer: 0 },
+          ],
+        },
+        {
+          title: 'Prova 2', plays: 2,
+          instructions: 'Ascolta la notizia e rispondi.',
+          instructionsEn: 'Listen to the news item and answer. It plays twice.',
+          audio: 'Da lunedì prossimo nel centro di Firenze sarà vietato circolare in macchina dalle sette alle venti. Il comune ha deciso di aumentare il numero degli autobus elettrici e di aprire tre nuovi parcheggi fuori dal centro. Chi abita in centro potrà chiedere un permesso speciale. Secondo il sindaco, l\'inquinamento diminuirà del trenta per cento.',
+          items: [
+            { q: 'Da quando cambia la regola?', options: ['Da lunedì prossimo', 'Da oggi', 'Dal mese prossimo'], answer: 0 },
+            { q: 'In centro non si potrà circolare…', options: ['dalle 7 alle 20.', 'tutto il giorno.', 'di notte.'], answer: 0 },
+            { q: 'Chi abita in centro…', options: ['potrà chiedere un permesso.', 'dovrà vendere la macchina.', 'pagherà di più.'], answer: 0 },
+            { q: 'Di quanto diminuirà l\'inquinamento?', options: ['Del 30%', 'Del 13%', 'Del 50%'], answer: 0 },
+          ],
+        },
+      ],
+    },
+    {
+      id: 'lesen', title: 'Test di comprensione della lettura', titleEn: 'Reading', minutes: 50,
+      parts: [
+        {
+          title: 'Prova 1',
+          instructions: 'Leggi il testo e rispondi alle domande.',
+          instructionsEn: 'Read the text and answer the questions.',
+          text: 'Sempre più giovani italiani scelgono di fare un\'esperienza di volontariato all\'estero dopo la laurea. Secondo un\'indagine recente, sei ragazzi su dieci pensano che sia un modo utile per imparare una lingua e conoscere altre culture. Molti, però, temono che queste esperienze non vengano considerate dalle aziende quando cercheranno lavoro. Gli esperti invece dicono il contrario: le aziende apprezzano chi sa adattarsi e lavorare in gruppo. "Al posto loro, partirei subito," dice una psicologa del lavoro.',
+          items: [
+            { q: 'Che cosa fanno sempre più giovani?', options: ['Volontariato all\'estero dopo la laurea', 'Un secondo corso di laurea', 'Un lavoro part-time'], answer: 0 },
+            { q: 'Che cosa pensano sei ragazzi su dieci?', options: ['Che sia utile per le lingue e le culture', 'Che sia una perdita di tempo', 'Che sia troppo caro'], answer: 0 },
+            { q: 'Di che cosa hanno paura molti?', options: ['Che le aziende non lo considerino', 'Di non trovare un posto', 'Di perdere gli amici'], answer: 0 },
+            { q: 'Che cosa pensa la psicologa?', options: ['Che dovrebbero partire', 'Che dovrebbero restare', 'Che dipende dal paese'], answer: 0 },
+          ],
+        },
+        {
+          title: 'Prova 2',
+          instructions: 'Leggi gli annunci e scegli la risposta giusta.',
+          instructionsEn: 'Read the notices and choose the right answer.',
+          items: [
+            { text: 'CORSO SERALE DI FOTOGRAFIA\nPer partecipare è necessario che i partecipanti abbiano una macchina fotografica. Iscrizioni entro il 15 marzo.', q: 'Per il corso bisogna…', options: ['avere una macchina fotografica.', 'iscriversi dopo il 15 marzo.', 'venire di mattina.'], answer: 0 },
+            { text: 'Si avvisano i condomini che giovedì l\'acqua verrà interrotta dalle 9 alle 13 per lavori.', q: 'Giovedì mattina…', options: ['non ci sarà l\'acqua.', 'ci sarà una riunione.', 'si pagherà l\'affitto.'], answer: 0 },
+            { text: 'Il rimborso sarà effettuato entro 30 giorni dalla richiesta, solo se il prodotto viene restituito con lo scontrino.', q: 'Per avere il rimborso serve…', options: ['lo scontrino.', 'una lettera.', 'pagare 30 euro.'], answer: 0 },
+          ],
+        },
+        {
+          title: 'Prova 3',
+          instructions: 'Leggi l\'email. Vero o falso?',
+          instructionsEn: 'Read the email. True or false?',
+          text: 'Gentile direttore,\nle scrivo perché sono molto delusa dal soggiorno nel vostro albergo. La camera che avevo prenotato con vista sul mare non era disponibile e ci avete dato una camera piccola sul parcheggio. Inoltre, l\'aria condizionata non funzionava. Mi aspetto che mi rimborsiate almeno una parte del prezzo. Se non riceverò una risposta entro una settimana, scriverò una recensione online.\nCordiali saluti,\nLaura Neri',
+          items: [
+            { q: 'Laura è soddisfatta del soggiorno.', options: VF, answer: 1 },
+            { q: 'La camera non aveva la vista sul mare.', options: VF, answer: 0 },
+            { q: 'L\'aria condizionata funzionava bene.', options: VF, answer: 1 },
+            { q: 'Laura chiede un rimborso parziale.', options: VF, answer: 0 },
+          ],
+        },
+      ],
+    },
+  ],
+  writing: [
+    {
+      title: 'Produzione scritta',
+      prompt: 'Un amico italiano vuole venire a vivere nella tua città. Scrivigli un\'email: dagli consigli su dove abitare, come trovare lavoro e che cosa fare nel tempo libero. Di\' che cosa pensi della tua città.',
+      promptEn: 'An Italian friend wants to come and live in your city. Write him an email: give advice on where to live, how to find work and what to do in your free time. Say what you think of your city.',
+      points: ['Dove abitare', 'Come trovare lavoro', 'Il tempo libero', 'La tua opinione sulla città'],
+      words: [80, 120],
+      model: "Caro Luca, che bella notizia! Se vieni a vivere a Manchester, ti consiglio di cercare casa nel quartiere nord: è vivace e gli affitti non sono troppo cari. Per il lavoro, al posto tuo mi iscriverei a qualche sito di annunci e porterei il curriculum nei ristoranti italiani del centro. Nel tempo libero potresti andare ai concerti: ce ne sono tanti! Penso che Manchester sia una città un po' grigia, ma la gente è simpatica e ci si diverte. Spero che tu venga presto! Un abbraccio, Tom",
+      checklist: ['Greeting and sign-off', 'All four points', 'Advice with ti consiglio di / al posto tuo + condizionale', 'Opinion with penso che + congiuntivo', 'Future for plans (se vieni…)', 'About 100 words'],
+    },
+  ],
+};
+
 /** Spread the right answers over all positions (the data lists them first). */
 const spread = (e: Exam): Exam => ({ ...e, modules: e.modules.map((m) => ({ ...m, parts: m.parts.map((p) => ({ ...p, items: vary(p.items) })) })) });
 
-/** A1 and A2; B1 comes with that level. */
-export const EXAMS_IT: Exam[] = [A1, A2].map(spread);
+export const EXAMS_IT: Exam[] = [A1, A2, B1].map(spread);

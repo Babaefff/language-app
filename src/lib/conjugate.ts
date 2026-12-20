@@ -316,6 +316,11 @@ export function lookupForm(form: string): FormInfo[] {
     for (const v of RU ? [] : Object.values(DE ? VERB_MAP_DE : IT ? VERB_MAP_IT : VERB_MAP_FR)) {
       const k = (DE ? participleDe(v as never) : IT ? participleIt(v as never) : participleFr(v as never)).toLowerCase();
       deIndex.set(k, [...(deIndex.get(k) ?? []), { inf: v.inf, tense: 'participio', person: -1 }]);
+      // Italian participles agree (andato, andata, andati, andate): index every ending.
+      if (IT && k.endsWith('o')) for (const e of ['a', 'i', 'e']) {
+        const f = k.slice(0, -1) + e;
+        if (!deIndex.has(f)) deIndex.set(f, [{ inf: v.inf, tense: 'participio', person: -1 }]);
+      }
     }
   }
   return deIndex.get(form.toLowerCase()) ?? [];

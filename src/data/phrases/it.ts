@@ -27,6 +27,12 @@ export const PHRASES_IT: Phrase[] = [
   { re: '(mi|ti|gli|le|ci|vi) manca|(mi|ti|gli|le|ci|vi) mancano', phrase: 'mi manca', en: 'I miss', literal: '… is missing to me', note: 'Like piacere: the thing you miss is the subject. Mi manca la città, mi mancano i miei amici.' },
   { re: '(ho|hai|ha|abbiamo|avete|hanno) paura', phrase: 'avere paura (di)', en: 'to be afraid (of)', literal: 'to have fear', note: 'Fear is something you have: ho paura dei cani.' },
   { re: 'che peccato', phrase: 'Che peccato!', en: 'What a shame!', literal: 'what a sin', note: 'A common reaction to bad news.' },
+  { re: 'ci vuole|ci vogliono', phrase: 'ci vuole / ci vogliono', en: 'it takes / you need', literal: 'there wants', note: 'ci vuole + one thing, ci vogliono + more: ci vuole un\'ora, ci vogliono due documenti.' },
+  { re: 'al posto (tuo|suo|vostro|mio)', phrase: 'al posto tuo', en: 'if I were you', literal: 'in your place', note: 'Followed by the condizionale: al posto tuo, partirei.' },
+  { re: 'secondo (me|te|lui|lei|noi|voi|loro)', phrase: 'secondo me', en: 'in my opinion', literal: 'according to me', note: 'Unlike penso che, it takes a normal verb: secondo me è vero.' },
+  { re: 'ti dispiace|le dispiace|mi dispiace', phrase: 'ti dispiace? / mi dispiace', en: 'do you mind? / I’m sorry', literal: 'does it displease you? / it displeases me', note: 'Ti dispiace + infinitive = do you mind …? Mi dispiace = I’m sorry.' },
+  { re: '(ho|hai|ha|abbiamo|avete|hanno) ragione|(ho|hai|ha|abbiamo|avete|hanno) torto', phrase: 'avere ragione / torto', en: 'to be right / wrong', literal: 'to have reason / wrong', note: 'Hai ragione = you’re right. Like hunger and age, Italian uses avere.' },
+  { re: 'fare due chiacchiere|due chiacchiere', phrase: 'fare due chiacchiere', en: 'to have a chat', literal: 'to make two chats', note: 'Two here just means "a few".' },
   { re: 'basta così', phrase: 'Basta così.', en: 'That’s all. / That’s enough.', literal: 'it is enough like this', note: 'What you say in a shop when you don’t want anything else.' },
   { re: 'fare il bucato|(ho|abbiamo|hai|ha) fatto il bucato', phrase: 'fare il bucato', en: 'to do the laundry', literal: 'to make the laundry', note: 'Housework often uses fare: fare il bucato, fare le pulizie, fare la spesa.' },
 ];

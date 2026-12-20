@@ -236,6 +236,24 @@ const IT: WritingPrompt[] = [
     words: [50, 80], units: ['it-a2-07', 'it-a2-18'],
     model: "Secondo me la città è più interessante della campagna: ci sono più negozi, cinema e ristoranti. Però è anche più cara e più rumorosa. In campagna la vita è più tranquilla e le case sono meno care, ma i negozi sono lontani. Io abito in città da cinque anni, però preferisco la campagna, perché amo la natura e il silenzio.",
   },
+  {
+    id: 'it-w-future', level: 'B1', title: 'My plans for the future', prompt: 'Describe your plans and dreams for the next five years.',
+    points: [{ text: 'Plans (future)', keys: ['farò', 'andrò', 'cercherò', 'comprerò', 'studierò', 'sarò'] }, { text: 'Dreams (condizionale)', keys: ['mi piacerebbe', 'vorrei', 'sarebbe'] }, { text: 'Hopes and doubts (congiuntivo)', keys: ['spero che', 'penso che', 'ho paura che'] }],
+    words: [80, 120], units: ['it-b1-01', 'it-b1-03', 'it-b1-06'],
+    model: "Nei prossimi cinque anni finirò l'università e cercherò un lavoro in un'azienda internazionale. Mi piacerebbe vivere all'estero per qualche anno, magari in Spagna, perché vorrei imparare bene un'altra lingua. Spero che la mia famiglia venga a trovarmi spesso! Un giorno vorrei aprire un piccolo caffè letterario: sarebbe il mio sogno. Ho paura che sia difficile, ma penso che valga la pena provarci.",
+  },
+  {
+    id: 'it-w-opinion', level: 'B1', title: 'Your opinion', prompt: 'Write a forum post: is it better to work from home or in the office? Give reasons.',
+    points: [{ text: 'Your opinion', keys: ['penso che', 'credo che', 'secondo me'] }, { text: 'Advantages', keys: ['vantaggio', 'vantaggi', 'meglio'] }, { text: 'Disadvantages', keys: ['svantaggio', 'svantaggi', 'però', 'invece'] }, { text: 'Conclusion', keys: ['quindi', 'insomma', 'per questo'] }],
+    words: [80, 120], units: ['it-b1-05', 'it-b1-07'],
+    model: "Secondo me lavorare da casa ha molti vantaggi. Non si perde tempo nel traffico e si può organizzare meglio la giornata. Però penso che ci siano anche degli svantaggi: a casa ci si sente soli e spesso si lavora troppo. È importante che ci sia un equilibrio. Quindi credo che la soluzione migliore sia lavorare due o tre giorni a casa e gli altri in ufficio.",
+  },
+  {
+    id: 'it-w-complaint', level: 'B1', title: 'A complaint', prompt: 'Write an email to a hotel about a problem during your stay and ask for a solution.',
+    points: [{ text: 'What was wrong', keys: ['non funzionava', 'era', 'non c\'era', 'sporca', 'rumore'] }, { text: 'How you felt', keys: ['deluso', 'delusa', 'mi dispiace', 'mi aspettavo'] }, { text: 'What you want', keys: ['rimborso', 'vorrei', 'mi aspetto che'] }, { text: 'Polite formulas', keys: ['gentile', 'cordiali saluti', 'distinti saluti'] }],
+    words: [80, 120], units: ['it-b1-14'],
+    model: "Gentile direttore, le scrivo per lamentarmi del mio soggiorno nel vostro albergo dal 3 al 6 agosto. La camera era sporca e la doccia non funzionava. Inoltre, la notte c'era molto rumore dalla strada. Sono rimasta molto delusa, perché mi aspettavo un servizio migliore. Vorrei un rimborso di almeno una notte. Spero che possiate risolvere il problema. Cordiali saluti, Anna Rossi",
+  },
 ];
 
 export const WRITING: WritingPrompt[] = LANG === 'de' ? DE : LANG === 'fr' ? FR : LANG === 'ru' ? RU : LANG === 'it' ? IT : ES;

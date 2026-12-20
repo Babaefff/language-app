@@ -1,6 +1,7 @@
 import type { Reading } from '../types';
 import { vary } from './registry';
 import { READINGS_IT_A2 } from './readings-a2';
+import { READINGS_IT_B1 } from './readings-b1';
 
 /** Original A1 texts, built only from grammar taught in the A1 units. */
 const READINGS_IT_A1: Reading[] = [
@@ -190,5 +191,5 @@ const SONGS: Reading[] = [
 ];
 
 const spread = (r: Reading): Reading => ({ ...r, questions: vary(r.questions) });
-export const READINGS_IT: Reading[] = [...READINGS_IT_A1, ...READINGS_IT_A2].map(spread);
+export const READINGS_IT: Reading[] = [...READINGS_IT_A1, ...READINGS_IT_A2, ...READINGS_IT_B1].map(spread);
 export const SONGS_IT: Reading[] = SONGS.map(spread);

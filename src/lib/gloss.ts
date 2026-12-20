@@ -24,6 +24,8 @@ export function gloss(token: string, glossary: Record<string, string> = {}): Glo
     const verb = forms[0] && !VERB_MAP[w.es] ? `also ${forms[0].inf} (${VERB_MAP[forms[0].inf].en})` : undefined;
     return { word: token, meaning: w.en, detail: [w.es !== t ? w.es : '', verb].filter(Boolean).join(' · ') || undefined, wordId: w.id };
   }
+  // The dictionary form of a course verb (vivere, fare): its meaning, as an infinitive.
+  if (VERB_MAP[t]) return { word: token, meaning: VERB_MAP[t].en, detail: 'infinitive' };
   if (forms.length) {
     const f = forms[0];
     const tense = f.tense === 'participio' ? 'participle' : f.tense === 'gerundio' ? 'gerund' : `${TENSE_MAP[f.tense].es}, ${personLabel(f.tense, f.person)}`;

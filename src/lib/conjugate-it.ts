@@ -178,9 +178,16 @@ export function splitFormsIt(inf: string, tense: Tense): (FormPartsIt | null)[] 
   });
 }
 
-export function allFormsIt(): { inf: string; tense: Tense; person: number; form: string }[] {
-  const out: { inf: string; tense: Tense; person: number; form: string }[] = [];
+/** Gerundio: -are → -ando, others → -endo (fare → facendo from the old stem face-). */
+export function gerundIt(def: VerbIt): string {
+  const p = parse(def);
+  return def.imp ? def.imp + 'ndo' : p.group === 'are' ? p.stem + 'ando' : p.stem + 'endo';
+}
+
+export function allFormsIt(): { inf: string; tense: Tense | 'gerundio'; person: number; form: string }[] {
+  const out: { inf: string; tense: Tense | 'gerundio'; person: number; form: string }[] = [];
   for (const v of VERBS_IT) {
+    out.push({ inf: v.inf, tense: 'gerundio', person: -1, form: gerundIt(v) });
     for (const t of TENSES_IT) {
       conjugateIt(v.inf, t.id).forEach((f, person) => {
         if (!f) return;

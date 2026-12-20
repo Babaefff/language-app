@@ -63,7 +63,7 @@ Pick the language in the header (🇪🇸 Spanish, 🇩🇪 German, 🇫🇷 Fre
 - **Spanish:** A1 → B1 (`src/data/*.ts`)
 - **German:** A1–B1, with 1,003 words, 29 grammar lessons and 14 readings (`src/data/de/`). Its own verb engine is in `src/lib/conjugate-de.ts`; it covers present, Perfekt, Präteritum, Futur, Konjunktiv II and imperative, including vowel changes and separable verbs.
 
-- **Italian:** A1 and A2: 39 lessons, 18 grammar lessons, 11 readings, 5 public-domain songs and the A1 and A2 mock exams (CILS format) (`src/data/it/`). B1 follows. Its verb engine is `src/lib/conjugate-it.ts` (present, passato prossimo with essere/avere, imperfetto, futuro, condizionale, congiuntivo, imperativo; -care/-gare and -iare spellings, -isc- verbs, reflexives). Accounts need the "Italian" section of `supabase/schema.sql` run once.
+- **Italian:** A1–B1: 57 lessons, 27 grammar lessons, 16 readings, 5 public-domain songs and the A1, A2 and B1 mock exams (CILS format) (`src/data/it/`). Its verb engine is `src/lib/conjugate-it.ts` (present, passato prossimo with essere/avere, imperfetto, futuro, condizionale, congiuntivo, imperativo; -care/-gare and -iare spellings, -isc- verbs, reflexives). Accounts need the "Italian" section of `supabase/schema.sql` run once.
 
 Scripts choose the language with `HABLO_LANG=de`.
 

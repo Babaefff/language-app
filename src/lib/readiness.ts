@@ -37,6 +37,9 @@ function buildIndex(): Index {
     const f = clean(form);
     if (!f) return;
     if (!exact.has(f)) exact.set(f, i);
+    // A word taught with an elided article ("l'ufficio") also teaches the bare word.
+    const bare = unelide(f);
+    if (bare !== f && bare && !exact.has(bare)) exact.set(bare, i);
     for (const st of stems(f, [1, 2])) if (!stemMap.has(st)) stemMap.set(st, i);
   };
   const putText = (text: string, i: number) => { for (const part of text.split(/[\s/,()]+/)) put(part, i); };

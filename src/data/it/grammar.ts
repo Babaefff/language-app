@@ -1,6 +1,7 @@
 import type { GrammarLesson } from '../types';
 import { ex, q } from './registry';
 import { GRAMMAR_IT_A2 } from './grammar-a2';
+import { GRAMMAR_IT_B1 } from './grammar-b1';
 
 /**
  * Italian grammar, in teaching order: every lesson uses only forms taught in it or before it.
@@ -311,4 +312,4 @@ ${ex('Posso aiutare?', 'Can I help?')} · ${ex('Voglio imparare l\'italiano.', '
   },
 ];
 
-export const GRAMMAR_IT: GrammarLesson[] = [...GRAMMAR_IT_A1, ...GRAMMAR_IT_A2];
+export const GRAMMAR_IT: GrammarLesson[] = [...GRAMMAR_IT_A1, ...GRAMMAR_IT_A2, ...GRAMMAR_IT_B1];
